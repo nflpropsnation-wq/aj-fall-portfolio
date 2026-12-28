@@ -1,0 +1,3 @@
+# Netlify also builds this repo: keep files that are not part of the site from being served
+/PropSignal_GitHub_Upload_Only.zip  /index.html  404!
+/AJ-FALL  /index.html  404!
